@@ -5,8 +5,8 @@
 
 | Team | Status |
 |---|---|
-| Member 1 | Add name |
-| Member 2 | Add name |
+| Member 1 | Günseli Çallı |
+| Member 2 | Sinem Oflaz |
 | Board | Tang Nano 9K · awaiting stock as of 11 December 2026 |
 | Board ID | Pending checkout |
 
